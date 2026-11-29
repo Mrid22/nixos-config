@@ -201,7 +201,6 @@
           }
         )
       ];
-      config.cudaSupport = true;
       config.allowUnfreePredicate = pkg:
         builtins.elem (lib.getName pkg) [
           "steam"
