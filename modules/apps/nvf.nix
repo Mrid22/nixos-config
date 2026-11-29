@@ -57,6 +57,7 @@
                 enable = true;
                 gitStatus.enable = true;
               };
+              formatter.conform-nvim.presets.black.enable = true;
               lsp = {
                 enable = true;
                 formatOnSave = true;
