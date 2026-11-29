@@ -12,6 +12,7 @@
                 tabstop = 2;
                 shiftwidth = 2;
               };
+              spellcheck.enable = true;
               comments.comment-nvim.enable = true;
               terminal.toggleterm.enable = true;
               git.gitsigns.enable = true;
@@ -57,7 +58,11 @@
                 enable = true;
                 gitStatus.enable = true;
               };
-              formatter.conform-nvim.presets.black.enable = true;
+              formatter.conform-nvim = {
+                enable = true;
+                presets.alejandra.enable = true;
+                presets.black.enable = true;
+              };
               lsp = {
                 enable = true;
                 formatOnSave = true;
