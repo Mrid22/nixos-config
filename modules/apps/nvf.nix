@@ -21,6 +21,11 @@
               ui.colorizer.enable = true;
               visuals.nvim-web-devicons.enable = true;
 
+              assistant.copilot = {
+                enable = true;
+                cmp.enable = true;
+              };
+
               theme = {
                 enable = true;
                 name = "tokyonight";
@@ -100,6 +105,7 @@
               };
               statusline.lualine.enable = true;
               autopairs.nvim-autopairs.enable = true;
+              autocomplete.enableSharedCmpSources = true;
               autocomplete.blink-cmp = {
                 enable = true;
                 friendly-snippets.enable = true;
