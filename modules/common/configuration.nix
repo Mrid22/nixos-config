@@ -108,7 +108,7 @@
           settings.main.capslock = "overload(control,escape)";
         };
       };
-      displayManager.sddm.enable = true;
+      displayManager.gdm.enable = true;
     };
 
     stylix = {
