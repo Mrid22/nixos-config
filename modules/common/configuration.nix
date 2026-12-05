@@ -27,6 +27,7 @@
         ];
       };
     };
+    virtualisation.docker.enable = true;
 
     hardware = {
       bluetooth = {
@@ -231,6 +232,7 @@
         wireguard-tools
         dotnet-sdk
         orca
+        beeper
         speechd
         devenv
       ];
