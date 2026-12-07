@@ -189,6 +189,7 @@
           "reaper-config-wrapper"
           "vscode-extension-VisualStudioToolsForUnity-vstuc"
           "copilot-language-server"
+          "beeper"
         ];
     };
 
