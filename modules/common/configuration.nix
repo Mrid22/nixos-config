@@ -109,7 +109,7 @@
           settings.main.capslock = "overload(control,escape)";
         };
       };
-      displayManager.gdm.enable = true;
+      displayManager.noctalia-greeter.enable = true;
     };
 
     stylix = {
