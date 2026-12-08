@@ -752,6 +752,26 @@
         "type": "github"
       }
     },
+    "nixos-chatgpt": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796435503,
+        "narHash": "sha256-h79Ec10XQv9YmkkS522w/gua1lMFsosIJby2FxL6Lhw=",
+        "owner": "csoftware-arigpt",
+        "repo": "nixos-chatgpt",
+        "rev": "55347cc8a3248ba9f3685bfb579a3f06723b0b34",
+        "type": "github"
+      },
+      "original": {
+        "owner": "csoftware-arigpt",
+        "repo": "nixos-chatgpt",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1795234589,
@@ -989,6 +1009,7 @@
         "hyprland": "hyprland",
         "import-tree": "import-tree",
         "musnix": "musnix",
+        "nixos-chatgpt": "nixos-chatgpt",
         "nixpkgs": "nixpkgs_2",
         "nvf": "nvf",
         "obsidian-extensions": "obsidian-extensions",
