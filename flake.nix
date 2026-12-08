@@ -31,6 +31,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nixos-chatgpt = {
+      url = "github:csoftware-arigpt/nixos-chatgpt";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     #   mridwrappers = {
     #     url = "git+file:///home/mridula/Documents/Coding/wrappers";
     #     inputs.nixpkgs.follows = "nixpkgs";

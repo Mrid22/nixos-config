@@ -198,6 +198,7 @@
         wrappedpkgs.kitty
         wrappedpkgs.default # Neovim
         wrappedpkgs.git
+        inputs.nixos-chatgpt.packages.${pkgs.stdenv.hostPlatform.system}.default
         prismlauncher
         lm_sensors
         eza
