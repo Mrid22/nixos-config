@@ -1,10 +1,6 @@
 {
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    disko = {
-      url = "github:nix-community/disko";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -54,10 +50,8 @@
       specialArgs = {inherit inputs;};
       modules = [
         inputs.home-manager.nixosModules.default
-        inputs.disko.nixosModules.disko
         inputs.nix-flatpak.nixosModules.nix-flatpak
         ./configuration.nix
-        ./disko.nix
       ];
     };
   };
