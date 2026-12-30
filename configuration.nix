@@ -120,6 +120,8 @@
     vim
     kitty
     bubblewrap
+    proton-vpn
+    wireguard-tools
     wl-clipboard
     godot
     pkgs.cudaPackages.cuda_nvcc
