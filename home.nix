@@ -355,8 +355,11 @@
         };
         statusline.lualine.enable = true;
         autopairs.nvim-autopairs.enable = true;
-        autocomplete.enableSharedCmpSources = true;
-        autocomplete.nvim-cmp.enable = true;
+        autocomplete = {
+          enableSharedCmpSources = true;
+          nvim-cmp.enable = true;
+        };
+        snippets.luasnip.enable = true;
       };
     };
 
