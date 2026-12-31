@@ -29,6 +29,8 @@
       enable = true;
       enableGitIntegration = true;
     };
+    localsend.enable = true;
+    localsend.openFirewall = true;
     gh = {
       enable = true;
       settings.git_protocol = "ssh";
@@ -300,17 +302,17 @@
           {
             key = "<leader>ff";
             mode = "n";
-            action = ":fzflua git_files<cr>";
+            action = ":FzfLua git_files<cr>";
           }
           {
             key = "<leader>fg";
             mode = "n";
-            action = ":fzflua live_grep_native<cr>";
+            action = ":FzfLua live_grep_native<cr>";
           }
           {
             key = "<leader>la";
             mode = "n";
-            action = ":fzflua lsp_code_actions<cr>";
+            action = ":FzfLua lsp_code_actions<cr>";
           }
         ];
         utility.oil-nvim = {
@@ -358,10 +360,7 @@
         statusline.lualine.enable = true;
         autopairs.nvim-autopairs.enable = true;
         autocomplete.enableSharedCmpSources = true;
-        autocomplete.blink-cmp = {
-          enable = true;
-          friendly-snippets.enable = true;
-        };
+        autocomplete.nvim-cmp.enable = true;
       };
     };
 
