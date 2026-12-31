@@ -29,8 +29,6 @@
       enable = true;
       enableGitIntegration = true;
     };
-    localsend.enable = true;
-    localsend.openFirewall = true;
     gh = {
       enable = true;
       settings.git_protocol = "ssh";

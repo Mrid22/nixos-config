@@ -113,6 +113,8 @@
   programs = {
     hyprland.enable = true;
     zsh.enable = true;
+    localsend.enable = true;
+    localsend.openFirewall = true;
   };
 
   nixpkgs.config.allowUnfree = true;
