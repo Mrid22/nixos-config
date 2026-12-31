@@ -1,6 +1,4 @@
 {
-  config,
-  lib,
   pkgs,
   inputs,
   ...
@@ -29,10 +27,9 @@
       desktop = themeOpacity;
     };
   };
-  boot.loader = {
-    limine.enable = true;
-    #efi.canTouchEfiVariables = true;
-  };
+
+  boot.loader.limine.enable = true;
+
   networking = {
     hostName = "nixos"; # Define your hostname.
     networkmanager.enable = true;
@@ -81,7 +78,6 @@
         }
       ];
     };
-    # Enable the GNOME Desktop Environment.
     displayManager.sddm.enable = true;
 
     printing.enable = true;
