@@ -138,6 +138,7 @@
     zen-browser = {
       enable = true;
       profiles.mridula = {
+        presets.arkenfox.enable = true;
         search = {
           force = true;
           default = "ddg";
