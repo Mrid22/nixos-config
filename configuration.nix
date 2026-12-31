@@ -117,6 +117,7 @@
   environment.systemPackages = with pkgs; [
     vim
     kitty
+    unrar
     bubblewrap
     proton-vpn
     wireguard-tools
