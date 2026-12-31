@@ -217,6 +217,7 @@
           noscript
           proton-pass
           sponsorblock
+          privacy-badger
           zen-internet
           #improved-tube
         ];
