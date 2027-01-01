@@ -52,7 +52,12 @@
     open = true;
     modesetting.enable = true;
   };
+  security.polkit = {
+    enable = true;
+    enablePkexecWrapper = true;
+  };
   services = {
+    howdy.enable = true;
     keyd = {
       enable = true;
       keyboards = {
