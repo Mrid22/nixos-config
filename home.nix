@@ -230,6 +230,10 @@
       enable = true;
       enableZshIntegration = true;
     };
+    pay-respects = {
+      enable = true;
+      enableZshIntegration = true;
+    };
     fzf = {
       enable = true;
       enableZshIntegration = true;
