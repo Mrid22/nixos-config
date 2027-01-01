@@ -122,6 +122,7 @@
   environment.systemPackages = with pkgs; [
     vim
     kitty
+    itch
     unrar
     bubblewrap
     proton-vpn
