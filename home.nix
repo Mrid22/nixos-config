@@ -64,9 +64,7 @@
           "clock"
         ];
         clock = {
-          format = "<span>   </span>{:%a %d %h:%m}";
-          tooltip-format = "<big>{:%y %b}</big>
-<tt><small>{calendar}</small></tt>";
+          format = "<span>   </span>{:%H:%M}";
         };
         battery = {
           states = {
@@ -219,6 +217,10 @@
           sponsorblock
           privacy-badger
           zen-internet
+          duckduckgo-privacy-essentials
+          consent-o-matic
+          clearurls
+          canvasblocker
           #improved-tube
         ];
       };
